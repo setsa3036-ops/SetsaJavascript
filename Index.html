@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>Setsas.Js</script> 
+    <script>
+        
+        //2.Declare variables using var, let and const
+        var name = "Setsa";
+        let age = 20;
+        const country = "South Africa";
+console.log(name);
+console.log(age);
+console.log(country);
+    
+
+//3.Function greet()
+function greet(name) {
+console.log("Hello World");
+}
+greet();
+
+//4.Array fruits
+let fruits = ["Apple", "Banana", "Orange"];
+console.log(fruits[1]);//second item
+
+//5.For loop 1 to 5
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+
+//6.Function:both numbers greater than 10 (AND)
+function greaterThan10(a, b) {
+    return a > 10 && b > 10;
+}
+console.log(greaterThan10(12, 15)); // true
+
+//7.Function less than 5 (OR) greater than 20
+function checkNumber(num) {
+    return num < 5 || num > 20;
+}
+console.log(checkNumber(3));  // true (less than 5)
+console.log(checkNumber(25)); // true (greater than 20)
+console.log(checkNumber(10)); // false (between 5 and 20)
+
+//8.Object car
+let car = {
+    brand: "MBW",
+    year: 2023
+};
+console.log(car.brand);
+
+//9.Set example
+let numbers = new Set([1, 2, 2, 3]);
+console.log(numbers);
+
+//10. Multiply() function
+function multiply(a, b) {
+     return a * b; 
+    } 
+
+    let result = multiply(5, 10);
+     console.log(result);
+
+    </script>
+</body>
+</html>
